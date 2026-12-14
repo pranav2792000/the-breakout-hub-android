@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#071630" />
+  <title>The Breakout Hub - Offline</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #071630;
+      color: #f8fafc;
+      text-align: center;
+      padding: 28px;
+    }
+    .mark {
+      width: 104px; height: 104px; border-radius: 26px;
+      border: 2px solid #2477b5; background: #092b52;
+      display: grid; place-items: center; margin-bottom: 24px;
+      color: #f5b637; font-size: 54px; font-weight: 800;
+    }
+    h1 { font-size: 25px; margin: 0 0 12px; }
+    p { max-width: 330px; color: #b9c8dc; line-height: 1.55; margin: 0; }
+    button {
+      margin-top: 24px; padding: 13px 25px; font-size: 16px;
+      font-weight: 650; border: 0; border-radius: 10px;
+      background: #1687c4; color: white; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="mark" aria-hidden="true">↗</div>
+  <h1>No internet connection</h1>
+  <p>The Breakout Hub needs an internet connection to load live market information. Check your network and try again.</p>
+  <button onclick="window.location.reload()">Retry</button>
+</body>
+</html>

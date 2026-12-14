@@ -1,0 +1,10 @@
+{
+  "appId": "com.thebreakouthub.app",
+  "appName": "The Breakout Hub",
+  "webDir": "www",
+  "server": {
+    "url": "https://the-breakout-hub-production-b867f262.up.railway.app/",
+    "cleartext": false,
+    "errorPath": "index.html"
+  }
+}
