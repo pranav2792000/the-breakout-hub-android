@@ -33,10 +33,8 @@ jobs:
       - name: Sync Capacitor
         run: npx cap sync android
 
-      - name: Compress Splash PNGs to WebP
-        run: |
-          sudo apt-get update && sudo apt-get install -y webp
-          find android/app/src/main/res -name "splash.png" -exec sh -c 'cwebp -q 80 "$1" -o "${1%.png}.webp" && rm "$1"' _ {} \;
+      - name: Remove Unused Full-Screen Splash Images
+        run: find android/app/src/main/res -name "splash.*" -delete
 
       - name: Build Shrunken Release APK
         working-directory: android
