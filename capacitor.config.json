@@ -3,8 +3,17 @@
   "appName": "The Breakout Hub",
   "webDir": "www",
   "server": {
-    "url": "https://the-breakout-hub-production-b867f262.up.railway.app/",
+    "url": "https://railway.app",
     "cleartext": false,
     "errorPath": "index.html"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "backgroundColor": "#0A0E1A",
+      "showSpinner": true,
+      "spinnerColor": "#10B981"
+    }
   }
 }
