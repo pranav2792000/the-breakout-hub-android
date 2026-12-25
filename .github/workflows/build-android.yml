@@ -30,10 +30,13 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Install Capacitor Push Notifications
+        run: npm install @capacitor/push-notifications
+
       - name: Generate App Icons from resources/icon.png
         run: npx capacitor-assets generate --android --iconBackgroundColor '#0A0E1A'
 
-      - name: Sync Capacitor
+      - name: Sync Capacitor Android
         run: npx cap sync android
 
       - name: Remove Unused Full-Screen Splash Images
@@ -50,10 +53,3 @@ jobs:
         with:
           name: the-breakout-hub-release-apk
           path: android/app/build/outputs/apk/release/*.apk
-
-      - name: Install Capacitor Push Notifications
-        run: npm install @capacitor/push-notifications
-      
-      - name: Sync Capacitor Android
-        run: npx cap sync android
-
