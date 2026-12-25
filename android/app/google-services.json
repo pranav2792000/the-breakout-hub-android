@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "76320282672",
+    "project_id": "the-breakout-hub",
+    "storage_bucket": "the-breakout-hub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76320282672:android:4bdb8a0fc9592fc6d635f5",
+        "android_client_info": {
+          "package_name": "com.thebreakouthub.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_DjLU10Swd8iI1uBDBSzr3XyGo81w4XU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
