@@ -30,6 +30,10 @@
 
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_icon"
+                    <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="breakout_alerts" />
+
             android:resource="@mipmap/ic_launcher" />
     </application>
 
